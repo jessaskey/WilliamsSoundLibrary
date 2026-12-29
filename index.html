@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Williams sound ROM catalog and create new sounds using the browser-based SoundLib editor.">
+  <title>Williams Sound Library</title>
+  <link rel="icon" type="image/x-icon" href="./SoundLib/favicon.ico">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #17364b;
+      --ink: #1b2a39;
+      --muted: #526579;
+      --blue: #21638b;
+      --border: #d8e1e8;
+      --page: #f1f5f8;
+      font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--ink); min-height: 100vh; display: flex; flex-direction: column; }
+    a { color: var(--blue); }
+    a:focus-visible { outline: 3px solid #6aa9d0; outline-offset: 5px; }
+    .wrap { width: min(100% - 40px, 1050px); margin: 0 auto; }
+    header { background: var(--navy); color: #fff; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 78px; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 13px; font-size: 19px; font-weight: 680; line-height: 1.25; }
+    .brand img { display: block; width: 42px; height: 42px; }
+    .repo { color: #e0edf5; font-size: 14px; text-decoration: none; white-space: nowrap; }
+    .repo:hover { text-decoration: underline; }
+    main { flex: 1; padding: 66px 0 56px; }
+    .intro { max-width: 740px; margin-bottom: 32px; }
+    h1 { font-size: clamp(31px, 5vw, 47px); line-height: 1.11; letter-spacing: -.035em; margin: 0 0 16px; color: var(--navy); }
+    .intro p { margin: 0; color: var(--muted); font-size: 18px; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 22px; }
+    .card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 29px; box-shadow: 0 3px 12px #17364b08; display:flex; flex-direction:column; }
+    .card h2 { color: var(--navy); font-size: 25px; letter-spacing: -.025em; line-height: 1.2; margin: 0 0 12px; }
+    .card p { color: var(--muted); margin: 0 0 16px; }
+    .card ul { padding: 0 0 0 20px; margin: 0 0 28px; color: var(--ink); font-size: 15px; }
+    .card li + li { margin-top: 7px; }
+    .button { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top:auto; padding: 12px 16px; background: var(--blue); color: #fff; border-radius: 6px; text-decoration: none; font-weight: 650; }
+    .button:hover { background: #174c6d; }
+    .button span { font-size: 20px; line-height: 1; }
+    footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; padding: 22px 0; }
+    footer .wrap { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 10px 24px; }
+    @media (max-width: 700px) {
+      main { padding: 35px 0 40px; }
+      .cards { grid-template-columns: 1fr; gap: 16px; }
+      .card { padding: 23px; }
+      .topbar { gap: 12px; flex-wrap: wrap; }
+      .brand { font-size: 17px; }
+      .intro p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <div class="brand"><img src="./SoundLib/favicon.ico" alt="" width="42" height="42">Williams Sound Library</div>
+      <a class="repo" href="https://github.com/jessaskey/WilliamsSoundLibrary">GitHub repository</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Explore and create Williams arcade sounds.</h1>
+      <p>A preservation and development project exploring the 6802-based sound hardware used in classic Williams video games and pinball machines.</p>
+    </div>
+    <div class="cards">
+      <section class="card">
+        <h2>Sound ROM Catalog</h2>
+        <p>Explore original sound configurations, the routines that generate them, and the games that use them.</p>
+        <ul>
+          <li>Listen to rendered WAV previews.</li>
+          <li>Compare sound parameters and related presets.</li>
+          <li>Find game-specific sound commands and ROM references.</li>
+        </ul>
+        <a class="button" href="./docs/index.html">Browse the sound catalog <span aria-hidden="true">&rarr;</span></a>
+      </section>
+      <section class="card">
+        <h2>SoundLib Editor</h2>
+        <p>Experiment with the original synthesis algorithms and design your own sounds directly in your browser.</p>
+        <ul>
+          <li>Edit GWAVE8 parameters, waveforms and period tables.</li>
+          <li>Render or play sounds live with Web Audio.</li>
+          <li>Export WAV files, custom presets and 6802 assembly.</li>
+        </ul>
+        <a class="button" href="./SoundLib/index.html">Launch SoundLib <span aria-hidden="true">&rarr;</span></a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Maintained by Jess Askey · Independent preservation and development project.</span>
+      <span>Not an official Williams product.</span>
+    </div>
+  </footer>
+</body>
+</html>
