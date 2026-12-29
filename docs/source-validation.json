@@ -1,0 +1,562 @@
+[
+  {
+    "rom": 1,
+    "game": "Defender",
+    "bytes": 2048,
+    "matchingBytes": 2046,
+    "differences": [
+      {
+        "address": "$F800",
+        "production": "FF",
+        "assembled": "FE"
+      },
+      {
+        "address": "$FDB6",
+        "production": "8B",
+        "assembled": "8A"
+      }
+    ],
+    "notes": "Two byte differences: $F800 checksum byte and $FDB6 data byte."
+  },
+  {
+    "rom": 2,
+    "game": "Stargate",
+    "bytes": 2048,
+    "matchingBytes": 2047,
+    "differences": [
+      {
+        "address": "$FFF7",
+        "production": "00",
+        "assembled": "FF"
+      }
+    ],
+    "notes": "One padding-byte difference ($FFF7)."
+  },
+  {
+    "rom": 3,
+    "game": "Robotron",
+    "bytes": 4096,
+    "matchingBytes": 4096,
+    "differences": [],
+    "notes": "Byte-for-byte identical."
+  },
+  {
+    "rom": 4,
+    "game": "Joust",
+    "bytes": 4096,
+    "matchingBytes": 3994,
+    "differences": [
+      {
+        "address": "$FF92",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF93",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF94",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF95",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF96",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF97",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF98",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF99",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF9A",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF9B",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF9C",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF9D",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF9E",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FF9F",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA0",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA1",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA2",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA3",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA4",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA5",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA6",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA7",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA8",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFA9",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFAA",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFAB",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFAC",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFAD",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFAE",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFAF",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB0",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB1",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB2",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB3",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB4",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB5",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB6",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB7",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB8",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFB9",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFBA",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFBB",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFBC",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFBD",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFBE",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFBF",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC0",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC1",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC2",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC3",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC4",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC5",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC6",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC7",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC8",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFC9",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFCA",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFCB",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFCC",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFCD",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFCE",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFCF",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD0",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD1",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD2",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD3",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD4",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD5",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD6",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD7",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD8",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFD9",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFDA",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFDB",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFDC",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFDD",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFDE",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFDF",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE0",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE1",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE2",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE3",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE4",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE5",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE6",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE7",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE8",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFE9",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFEA",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFEB",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFEC",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFED",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFEE",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFEF",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF0",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF1",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF2",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF3",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF4",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF5",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF6",
+        "production": "00",
+        "assembled": "FF"
+      },
+      {
+        "address": "$FFF7",
+        "production": "00",
+        "assembled": "FF"
+      }
+    ],
+    "notes": "102 padding-byte differences in $FF92\u2013$FFF7."
+  }
+]

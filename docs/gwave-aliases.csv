@@ -1,0 +1,296 @@
+﻿Original data ID,Canonical GWAVE8 ID,Native format,Initial FOFSET hex,Original labels,Original source locations
+gwave:00,gwave8:00,GWAVE (7-byte),00,HBDV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Black Knight/sound12.716 $FED5; Cosmic Gunfight/sound12.716 $FE19; Defender/sound12.716 $FED6; Jungle Lord/sound12.716 $FE6F; Laser Cue/sound12.716 $FD5E; Solar Fire/sound12.716 $FEB3
+gwave:01,gwave8:31,GWAVE (7-byte),00,STDV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Defender/sound12.716 $FEDD; Jungle Lord/sound12.716 $FE76
+gwave:02,gwave8:08,GWAVE (7-byte),00,DP1V,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; VSNDRM4.SRC ; jl2_snd.asm ; Black Knight/sound12.716 $FEDC; Cosmic Gunfight/sound12.716 $FE27; Defender/sound12.716 $FEE4; Joust/sound12.532 $F917; Jungle Lord/sound12.716 $FE7D; Laser Cue/sound12.716 $FD65
+gwave:03,gwave8:32,GWAVE (7-byte),00,XBV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Cosmic Gunfight/sound12.716 $FE20; Defender/sound12.716 $FEEB; Jungle Lord/sound12.716 $FE84
+gwave:04,gwave8:33,GWAVE (7-byte),00,BBSV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Cosmic Gunfight/sound12.716 $FE35; Defender/sound12.716 $FEF2; Jungle Lord/sound12.716 $FE92
+gwave:05,gwave8:34,GWAVE (7-byte),00,HBEV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Defender/sound12.716 $FEF9; Jungle Lord/sound12.716 $FE99
+gwave:06,gwave8:35,GWAVE (7-byte),00,PROTV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; VSNDRM4.SRC ; jl2_snd.asm ; Defender/sound12.716 $FF00; Joust/sound12.532 $F91E; Jungle Lord/sound12.716 $FEA0
+gwave:07,gwave8:36,GWAVE (7-byte),00,SPNRV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; VSNDRM4.SRC ; jl2_snd.asm ; Defender/sound12.716 $FF07; Joust/sound12.532 $F925; Jungle Lord/sound12.716 $FEAE
+gwave:08,gwave8:37,GWAVE (7-byte),00,CLDWNV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; VSNDRM4.SRC ; jl2_snd.asm ; Defender/sound12.716 $FF0E; Joust/sound12.532 $F92C; Jungle Lord/sound12.716 $FEBC
+gwave:09,gwave8:38,GWAVE (7-byte),00,SV3,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; Defender/sound12.716 $FF15
+gwave:10,gwave8:39,GWAVE (7-byte),00,ED10,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; VSNDRM4.SRC ; Defender/sound12.716 $FF1C; Joust/sound12.532 $F933
+gwave:11,gwave8:40,GWAVE (7-byte),00,ED12,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; Defender/sound12.716 $FF23
+gwave:12,gwave8:41,GWAVE (7-byte),00,ED17,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; VSNDRM4.SRC ; Defender/sound12.716 $FF2A; Joust/sound12.532 $F98E
+gwave:13,gwave8:42,GWAVE (7-byte),00,BONV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Defender/sound12.716 $FF31; Jungle Lord/sound12.716 $FECA
+gwave:14,gwave8:43,GWAVE (7-byte),00,TRBV,VSNDRM1.SRC ; VSNDRM2.SRC ; VSNDRM3.SRC ; jl2_snd.asm ; Cosmic Gunfight/sound12.716 $FEAC; Defender/sound12.716 $FF38; Jungle Lord/sound12.716 $FED1
+gwave:15,gwave8:44,GWAVE (7-byte),00,HUNV,VSNDRM3.SRC ; VSNDRM4.SRC ; jl2_snd.asm ; Joust/sound12.532 $F93A; Jungle Lord/sound12.716 $FE8B; Laser Cue/sound12.716 $FD88
+gwave:16,gwave8:45,GWAVE (7-byte),00,SPD,VSNDRM3.SRC ; Laser Cue/sound12.716 $FD8F
+gwave:17,gwave8:46,GWAVE (7-byte),00,SPNV,VSNDRM3.SRC ; Laser Cue/sound12.716 $FD96
+gwave:18,gwave8:47,GWAVE (7-byte),00,STRT,VSNDRM3.SRC ; VSNDRM4.SRC ; Joust/sound12.532 $F941; Laser Cue/sound12.716 $FD9D
+gwave:19,gwave8:48,GWAVE (7-byte),00,SP1V,VSNDRM3.SRC ; Laser Cue/sound12.716 $FDA4
+gwave:20,gwave8:49,GWAVE (7-byte),00,SSPV,VSNDRM3.SRC ; Laser Cue/sound12.716 $FDAB
+gwave:21,gwave8:50,GWAVE (7-byte),00,BMPV,VSNDRM3.SRC ; VSNDRM4.SRC ; Joust/sound12.532 $F948; Laser Cue/sound12.716 $FDB2
+gwave:22,gwave8:51,GWAVE (7-byte),00,WIRDV,VSNDRM3.SRC ; VSNDRM4.SRC ; Joust/sound12.532 $F99C
+gwave:23,gwave8:13,GWAVE (7-byte),00,GDYUKV,VSNDRM3.SRC ; jl2_snd.asm ; Cosmic Gunfight/sound12.716 $FE58; Jungle Lord/sound12.716 $FEB5; Laser Cue/sound12.716 $FDB9
+gwave:24,gwave8:52,GWAVE (7-byte),00,BK8,VSNDRM3.SRC ; Black Knight/sound12.716 $FEF8; Hyperball/sound12.532 $F7EE; Laser Cue/sound12.716 $FD81
+gwave:25,gwave8:53,GWAVE (7-byte),00,SF10,VSNDRM3.SRC ; VSNDRM4.SRC ; Hyperball/sound12.532 $F7F5; Joust/sound12.532 $F94F; Laser Cue/sound12.716 $FDC0; Solar Fire/sound12.716 $FEA5
+gwave:26,gwave8:54,GWAVE (7-byte),00,BIL30,VSNDRM3.SRC ; Hyperball/sound12.532 $F7FC
+gwave:27,gwave8:55,GWAVE (7-byte),00,SV0,VSNDRM4.SRC ; Barracora/sound12.716 $FE44; Joust/sound12.532 $F956; Pharaoh/sound12.716 $FD87
+gwave:28,gwave8:56,GWAVE (7-byte),00,SV1,VSNDRM4.SRC ; Barracora/sound12.716 $FE4B; Joust/sound12.532 $F95D; Pharaoh/sound12.716 $FD8E
+gwave:29,gwave8:57,GWAVE (7-byte),00,SV2,VSNDRM4.SRC ; Barracora/sound12.716 $FE52; Joust/sound12.532 $F964; Pharaoh/sound12.716 $FD95
+gwave:30,gwave8:58,GWAVE (7-byte),00,SVA,VSNDRM4.SRC ; Barracora/sound12.716 $FE8A; Joust/sound12.532 $F96B; Pharaoh/sound12.716 $FDCD
+gwave:31,gwave8:59,GWAVE (7-byte),00,SVB,VSNDRM4.SRC ; Barracora/sound12.716 $FE91; Joust/sound12.532 $F972; Pharaoh/sound12.716 $FDD4
+gwave:32,gwave8:60,GWAVE (7-byte),00,SVF,VSNDRM4.SRC ; Barracora/sound12.716 $FEAD; Joust/sound12.532 $F979; Pharaoh/sound12.716 $FDF0
+gwave:33,gwave8:61,GWAVE (7-byte),00,SVTAB[15],VSNDRM4.SRC ; Joust/sound12.532 $F980
+gwave:34,gwave8:62,GWAVE (7-byte),00,SVTAB[16],VSNDRM4.SRC ; Joust/sound12.532 $F987
+gwave:35,gwave8:63,GWAVE (7-byte),00,CYNEW,VSNDRM4.SRC ; Joust/sound12.532 $F995
+gwave:36,gwave8:64,GWAVE (7-byte),00,WIRDV2,VSNDRM4.SRC ; Joust/sound12.532 $F9A3
+gwave:37,gwave8:65,GWAVE (7-byte),00,,jl2_snd.asm ; Black Knight/sound12.716 $FECE; Jungle Lord/sound12.716 $FE68; Laser Cue/sound12.716 $FD57; Solar Fire/sound12.716 $FE6D
+gwave:38,gwave8:66,GWAVE (7-byte),00,,jl2_snd.asm ; Jungle Lord/sound12.716 $FEA7
+gwave:39,gwave8:67,GWAVE (7-byte),00,,jl2_snd.asm ; Jungle Lord/sound12.716 $FEC3
+gwave:40,gwave8:68,GWAVE (7-byte),00,,jl2_snd.asm 
+gwave:41,gwave8:69,GWAVE (7-byte),00,,Barracora/sound12.716 $FE59; Pharaoh/sound12.716 $FD9C
+gwave:42,gwave8:70,GWAVE (7-byte),00,,Barracora/sound12.716 $FE60; Hyperball/sound12.532 $F7E0; Pharaoh/sound12.716 $FDA3
+gwave:43,gwave8:71,GWAVE (7-byte),00,,Barracora/sound12.716 $FE67; Pharaoh/sound12.716 $FDAA
+gwave:44,gwave8:72,GWAVE (7-byte),00,,Barracora/sound12.716 $FE6E; Hyperball/sound12.532 $F7E7; Pharaoh/sound12.716 $FDB1
+gwave:45,gwave8:73,GWAVE (7-byte),00,,Barracora/sound12.716 $FE75; Pharaoh/sound12.716 $FDB8
+gwave:46,gwave8:74,GWAVE (7-byte),00,,Barracora/sound12.716 $FE7C; Pharaoh/sound12.716 $FDBF
+gwave:47,gwave8:75,GWAVE (7-byte),00,,Barracora/sound12.716 $FE83; Pharaoh/sound12.716 $FDC6
+gwave:48,gwave8:76,GWAVE (7-byte),00,,Barracora/sound12.716 $FE98; Pharaoh/sound12.716 $FDDB
+gwave:49,gwave8:77,GWAVE (7-byte),00,,Barracora/sound12.716 $FE9F; Pharaoh/sound12.716 $FDE2
+gwave:50,gwave8:78,GWAVE (7-byte),00,,Barracora/sound12.716 $FEA6; Pharaoh/sound12.716 $FDE9
+gwave:51,gwave8:79,GWAVE (7-byte),00,,Barracora/sound12.716 $FEB4; Pharaoh/sound12.716 $FDF7
+gwave:52,gwave8:80,GWAVE (7-byte),00,,Black Knight/sound12.716 $FEE3; Laser Cue/sound12.716 $FD6C
+gwave:53,gwave8:81,GWAVE (7-byte),00,,Black Knight/sound12.716 $FEEA; Laser Cue/sound12.716 $FD73
+gwave:54,gwave8:82,GWAVE (7-byte),00,,Black Knight/sound12.716 $FEF1; Laser Cue/sound12.716 $FD7A
+gwave:55,gwave8:83,GWAVE (7-byte),00,,Black Knight/sound12.716 $FEFF
+gwave:56,gwave8:84,GWAVE (7-byte),00,,Black Knight/sound12.716 $FF06; Laser Cue/sound12.716 $FDC7; Solar Fire/sound12.716 $FEDD
+gwave:57,gwave8:85,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE2E
+gwave:58,gwave8:86,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE3C
+gwave:59,gwave8:09,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE43
+gwave:60,gwave8:11,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE4A
+gwave:61,gwave8:87,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE51
+gwave:62,gwave8:05,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE5F
+gwave:63,gwave8:88,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE66
+gwave:64,gwave8:01,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE6D
+gwave:65,gwave8:02,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE74
+gwave:66,gwave8:17,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE7B
+gwave:67,gwave8:16,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE82
+gwave:68,gwave8:89,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE89
+gwave:69,gwave8:14,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE90
+gwave:70,gwave8:18,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE97
+gwave:71,gwave8:90,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FE9E
+gwave:72,gwave8:91,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FEA5
+gwave:73,gwave8:22,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FEB3
+gwave:74,gwave8:92,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FEBA
+gwave:75,gwave8:93,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FEC1
+gwave:76,gwave8:23,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FEC8
+gwave:77,gwave8:15,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FECF
+gwave:78,gwave8:94,GWAVE (7-byte),00,,Cosmic Gunfight/sound12.716 $FED6
+gwave:79,gwave8:95,GWAVE (7-byte),00,,Hyperball/sound12.532 $F803
+gwave:80,gwave8:96,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE66
+gwave:81,gwave8:97,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE74
+gwave:82,gwave8:98,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE7B
+gwave:83,gwave8:99,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE82
+gwave:84,gwave8:100,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE89
+gwave:85,gwave8:101,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE90
+gwave:86,gwave8:102,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE97
+gwave:87,gwave8:103,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FE9E
+gwave:88,gwave8:104,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FEAC
+gwave:89,gwave8:105,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FEBA
+gwave:90,gwave8:106,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FEC1
+gwave:91,gwave8:107,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FEC8
+gwave:92,gwave8:108,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FECF
+gwave:93,gwave8:109,GWAVE (7-byte),00,,Solar Fire/sound12.716 $FED6
+gwave8:00,gwave8:00,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FDD4
+gwave8:01,gwave8:01,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FDDC
+gwave8:02,gwave8:02,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FDE4
+gwave8:03,gwave8:03,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FDEC
+gwave8:04,gwave8:04,GWAVE8 (8-byte),B9,,Varkon/sound12.716 $FDF4
+gwave8:05,gwave8:05,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FDFC
+gwave8:06,gwave8:06,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE04
+gwave8:07,gwave8:07,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE0C
+gwave8:08,gwave8:08,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE14
+gwave8:09,gwave8:09,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE1C
+gwave8:10,gwave8:10,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE24
+gwave8:11,gwave8:11,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE2C
+gwave8:12,gwave8:12,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE34
+gwave8:13,gwave8:13,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE3C
+gwave8:14,gwave8:14,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE44
+gwave8:15,gwave8:15,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE4C
+gwave8:16,gwave8:16,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE54
+gwave8:17,gwave8:17,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE5C
+gwave8:18,gwave8:18,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE64
+gwave8:19,gwave8:19,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE6C
+gwave8:20,gwave8:20,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE74
+gwave8:21,gwave8:21,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE7C
+gwave8:22,gwave8:22,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE84
+gwave8:23,gwave8:23,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE8C
+gwave8:24,gwave8:24,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE94
+gwave8:25,gwave8:25,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FE9C
+gwave8:26,gwave8:26,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FEA4
+gwave8:27,gwave8:27,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FEAC
+gwave8:28,gwave8:28,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FEB4
+gwave8:29,gwave8:29,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FEBC
+gwave8:30,gwave8:30,GWAVE8 (8-byte),00,,Varkon/sound12.716 $FEC4
+gw7-native:000,gwave8:00,GWAVE7 (ROM1–3),00,SVTAB index 0,Blaster/proto5_blaster_3021_rom_18.sb13 $F7BF
+gw7-native:049,gwave8:00,GWAVE7 (Inferno),00,SVTAB index 5,Inferno/ic8.inf $FBD5
+gw7-native:160,gwave8:00,GWAVE7 (late),00,SVTAB index 0,Turkey Shoot/rom1.ic8 $F32E
+gw7-native:002,gwave8:08,GWAVE7 (ROM1–3),00,SVTAB index 2,Blaster/proto5_blaster_3021_rom_18.sb13 $F7CD
+gw7-native:055,gwave8:08,GWAVE7 (ROM4),00,SVTAB index 0,Joust2/cpu_2764_ic8_rom1_rev1.0f $F93E
+gw7-native:130,gwave8:08,GWAVE7 (Sinistar),00,SVTAB index 8,sinistar-front-full.bin $F9F3; Sinistar/video_sound_rom_10_std.ic12 $F9F1
+gw7-native:023,gwave8:13,GWAVE7 (ROM1–3),00,SVTAB index 23,Blaster/proto5_blaster_3021_rom_18.sb13 $F860
+gw7-native:001,gwave8:31,GWAVE7 (ROM1–3),00,SVTAB index 1,Blaster/proto5_blaster_3021_rom_18.sb13 $F7C6
+gw7-native:003,gwave8:32,GWAVE7 (ROM1–3),00,SVTAB index 3,Blaster/proto5_blaster_3021_rom_18.sb13 $F7D4
+gw7-native:078,gwave8:33,GWAVE7 (late),00,SVTAB index 2,Mystic Marathon/mm01_1.a08 $E40A; Turkey Shoot/rom1.ic8 $F33C
+gw7-native:005,gwave8:34,GWAVE7 (ROM1–3),00,SVTAB index 5,Blaster/proto5_blaster_3021_rom_18.sb13 $F7E2
+gw7-native:077,gwave8:34,GWAVE7 (late),00,SVTAB index 1,Mystic Marathon/mm01_1.a08 $E403; Turkey Shoot/rom1.ic8 $F335
+gw7-native:006,gwave8:35,GWAVE7 (ROM1–3),00,SVTAB index 6,Blaster/proto5_blaster_3021_rom_18.sb13 $F7E9
+gw7-native:056,gwave8:35,GWAVE7 (ROM4),00,SVTAB index 1,Joust2/cpu_2764_ic8_rom1_rev1.0f $F945
+gw7-native:161,gwave8:35,GWAVE7 (late),00,SVTAB index 3,Turkey Shoot/rom1.ic8 $F343
+gw7-native:057,gwave8:36,GWAVE7 (ROM4),00,SVTAB index 2,Joust2/cpu_2764_ic8_rom1_rev1.0f $F94C
+gw7-native:008,gwave8:37,GWAVE7 (ROM1–3),00,SVTAB index 8,Blaster/proto5_blaster_3021_rom_18.sb13 $F7F7
+gw7-native:058,gwave8:37,GWAVE7 (ROM4),00,SVTAB index 3,Joust2/cpu_2764_ic8_rom1_rev1.0f $F953
+gw7-native:050,gwave8:38,GWAVE7 (Inferno),00,SVTAB index 6,Inferno/ic8.inf $FBDC
+gw7-native:059,gwave8:39,GWAVE7 (ROM4),00,SVTAB index 4,Joust2/cpu_2764_ic8_rom1_rev1.0f $F95A
+gw7-native:012,gwave8:41,GWAVE7 (ROM1–3),00,SVTAB index 12,Blaster/proto5_blaster_3021_rom_18.sb13 $F813
+gw7-native:072,gwave8:41,GWAVE7 (ROM4),00,SVTAB index 17,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9B5
+gw7-native:014,gwave8:43,GWAVE7 (ROM1–3),00,SVTAB index 14,Blaster/proto5_blaster_3021_rom_18.sb13 $F821
+gw7-native:015,gwave8:44,GWAVE7 (ROM1–3),00,SVTAB index 15,Blaster/proto5_blaster_3021_rom_18.sb13 $F828
+gw7-native:060,gwave8:44,GWAVE7 (ROM4),00,SVTAB index 5,Joust2/cpu_2764_ic8_rom1_rev1.0f $F961
+gw7-native:016,gwave8:45,GWAVE7 (ROM1–3),00,SVTAB index 16,Blaster/proto5_blaster_3021_rom_18.sb13 $F82F
+gw7-native:017,gwave8:46,GWAVE7 (ROM1–3),00,SVTAB index 17,Blaster/proto5_blaster_3021_rom_18.sb13 $F836
+gw7-native:061,gwave8:47,GWAVE7 (ROM4),00,SVTAB index 6,Joust2/cpu_2764_ic8_rom1_rev1.0f $F968
+gw7-native:019,gwave8:48,GWAVE7 (ROM1–3),00,SVTAB index 19,Blaster/proto5_blaster_3021_rom_18.sb13 $F844
+gw7-native:085,gwave8:49,GWAVE7 (late),00,SVTAB index 9,Mystic Marathon/mm01_1.a08 $E43B; Turkey Shoot/rom1.ic8 $F36D
+gw7-native:062,gwave8:50,GWAVE7 (ROM4),00,SVTAB index 7,Joust2/cpu_2764_ic8_rom1_rev1.0f $F96F
+gw7-native:022,gwave8:51,GWAVE7 (ROM1–3),00,SVTAB index 22,Blaster/proto5_blaster_3021_rom_18.sb13 $F859
+gw7-native:074,gwave8:51,GWAVE7 (ROM4),00,SVTAB index 19,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9C3; Splat/video_sound_rom_13_std.ic12 $FA3E
+gw7-native:024,gwave8:52,GWAVE7 (ROM1–3),00,SVTAB index 24,Blaster/proto5_blaster_3021_rom_18.sb13 $F867
+gw7-native:025,gwave8:53,GWAVE7 (ROM1–3),00,SVTAB index 25,Blaster/proto5_blaster_3021_rom_18.sb13 $F86E
+gw7-native:063,gwave8:53,GWAVE7 (ROM4),00,SVTAB index 8,Joust2/cpu_2764_ic8_rom1_rev1.0f $F976
+gw7-native:164,gwave8:53,GWAVE7 (late),00,SVTAB index 7,Turkey Shoot/rom1.ic8 $F35F
+gw7-native:026,gwave8:54,GWAVE7 (ROM1–3),00,SVTAB index 26,Blaster/proto5_blaster_3021_rom_18.sb13 $F875
+gw7-native:027,gwave8:55,GWAVE7 (Bubbles),00,SVTAB index 0,Bubbles/video_sound_rom_5_std_771.ic12 $F734
+gw7-native:064,gwave8:55,GWAVE7 (ROM4),00,SVTAB index 9,Joust2/cpu_2764_ic8_rom1_rev1.0f $F97D
+gw7-native:115,gwave8:55,GWAVE7 (late),00,SVTAB index 17,Mystic Marathon/mm01_1.a08 $F46F; Turkey Shoot/rom1.ic8 $E3DB
+gw7-native:065,gwave8:56,GWAVE7 (ROM4),00,SVTAB index 10,Joust2/cpu_2764_ic8_rom1_rev1.0f $F984
+gw7-native:029,gwave8:57,GWAVE7 (Bubbles),00,SVTAB index 2,Bubbles/video_sound_rom_5_std_771.ic12 $F742
+gw7-native:066,gwave8:57,GWAVE7 (ROM4),00,SVTAB index 11,Joust2/cpu_2764_ic8_rom1_rev1.0f $F98B
+gw7-native:037,gwave8:58,GWAVE7 (Bubbles),00,SVTAB index 10,Bubbles/video_sound_rom_5_std_771.ic12 $F77A
+gw7-native:067,gwave8:58,GWAVE7 (ROM4),00,SVTAB index 12,Joust2/cpu_2764_ic8_rom1_rev1.0f $F992
+gw7-native:117,gwave8:58,GWAVE7 (late),00,SVTAB index 19,Mystic Marathon/mm01_1.a08 $F47D
+gw7-native:068,gwave8:59,GWAVE7 (ROM4),00,SVTAB index 13,Joust2/cpu_2764_ic8_rom1_rev1.0f $F999
+gw7-native:069,gwave8:60,GWAVE7 (ROM4),00,SVTAB index 14,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9A0
+gw7-native:118,gwave8:60,GWAVE7 (late),00,SVTAB index 20,Mystic Marathon/mm01_1.a08 $F484
+gw7-native:070,gwave8:61,GWAVE7 (ROM4),00,SVTAB index 15,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9A7
+gw7-native:010,gwave8:62,GWAVE7 (ROM1–3),00,SVTAB index 10,Blaster/proto5_blaster_3021_rom_18.sb13 $F805
+gw7-native:071,gwave8:62,GWAVE7 (ROM4),00,SVTAB index 16,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9AE
+gw7-native:073,gwave8:63,GWAVE7 (ROM4),00,SVTAB index 18,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9BC
+gw7-native:075,gwave8:64,GWAVE7 (ROM4),00,SVTAB index 20,Joust2/cpu_2764_ic8_rom1_rev1.0f $F9CA; Splat/video_sound_rom_13_std.ic12 $FA45
+gw7-native:031,gwave8:70,GWAVE7 (Bubbles),00,SVTAB index 4,Bubbles/video_sound_rom_5_std_771.ic12 $F750
+gw7-native:032,gwave8:71,GWAVE7 (Bubbles),00,SVTAB index 5,Bubbles/video_sound_rom_5_std_771.ic12 $F757
+gw7-native:034,gwave8:73,GWAVE7 (Bubbles),00,SVTAB index 7,Bubbles/video_sound_rom_5_std_771.ic12 $F765
+gw7-native:035,gwave8:74,GWAVE7 (Bubbles),00,SVTAB index 8,Bubbles/video_sound_rom_5_std_771.ic12 $F76C
+gw7-native:036,gwave8:75,GWAVE7 (Bubbles),00,SVTAB index 9,Bubbles/video_sound_rom_5_std_771.ic12 $F773
+gw7-native:039,gwave8:76,GWAVE7 (Bubbles),00,SVTAB index 12,Bubbles/video_sound_rom_5_std_771.ic12 $F788
+gw7-native:041,gwave8:78,GWAVE7 (Bubbles),00,SVTAB index 14,Bubbles/video_sound_rom_5_std_771.ic12 $F796
+gw7-native:004,gwave8:110,GWAVE7 (ROM1–3),00,SVTAB index 4,Blaster/proto5_blaster_3021_rom_18.sb13 $F7DB
+gw7-native:007,gwave8:111,GWAVE7 (ROM1–3),00,SVTAB index 7,Blaster/proto5_blaster_3021_rom_18.sb13 $F7F0
+gw7-native:040,gwave8:111,GWAVE7 (Bubbles),00,SVTAB index 13,Bubbles/video_sound_rom_5_std_771.ic12 $F78F
+gw7-native:009,gwave8:112,GWAVE7 (ROM1–3),00,SVTAB index 9,Blaster/proto5_blaster_3021_rom_18.sb13 $F7FE
+gw7-native:011,gwave8:113,GWAVE7 (ROM1–3),00,SVTAB index 11,Blaster/proto5_blaster_3021_rom_18.sb13 $F80C
+gw7-native:134,gwave8:113,GWAVE7 (Sinistar),00,SVTAB index 12,sinistar-front-full.bin $FA0F; Sinistar/video_sound_rom_10_std.ic12 $FA0D
+gw7-native:013,gwave8:114,GWAVE7 (ROM1–3),00,SVTAB index 13,Blaster/proto5_blaster_3021_rom_18.sb13 $F81A
+gw7-native:018,gwave8:115,GWAVE7 (ROM1–3),00,SVTAB index 18,Blaster/proto5_blaster_3021_rom_18.sb13 $F83D
+gw7-native:125,gwave8:115,GWAVE7 (Sinistar),00,SVTAB index 3,sinistar-front-full.bin $F9D0; Sinistar/video_sound_rom_10_std.ic12 $F9CE
+gw7-native:020,gwave8:116,GWAVE7 (ROM1–3),00,SVTAB index 20,Blaster/proto5_blaster_3021_rom_18.sb13 $F84B
+gw7-native:021,gwave8:117,GWAVE7 (ROM1–3),00,SVTAB index 21,Blaster/proto5_blaster_3021_rom_18.sb13 $F852
+gw7-native:028,gwave8:118,GWAVE7 (Bubbles),00,SVTAB index 1,Bubbles/video_sound_rom_5_std_771.ic12 $F73B
+gw7-native:030,gwave8:119,GWAVE7 (Bubbles),00,SVTAB index 3,Bubbles/video_sound_rom_5_std_771.ic12 $F749
+gw7-native:101,gwave8:119,GWAVE7 (late),00,SVTAB index 3,Mystic Marathon/mm01_1.a08 $F40D
+gw7-native:140,gwave8:119,GWAVE7 (ROM4),00,SVTAB index 3,Splat/video_sound_rom_13_std.ic12 $FA0D
+gw7-native:033,gwave8:120,GWAVE7 (Bubbles),00,SVTAB index 6,Bubbles/video_sound_rom_5_std_771.ic12 $F75E
+gw7-native:038,gwave8:121,GWAVE7 (Bubbles),00,SVTAB index 11,Bubbles/video_sound_rom_5_std_771.ic12 $F781
+gw7-native:042,gwave8:122,GWAVE7 (Bubbles),00,SVTAB index 15,Bubbles/video_sound_rom_5_std_771.ic12 $F79D
+gw7-native:043,gwave8:123,GWAVE7 (Bubbles),00,SVTAB index 16,Bubbles/video_sound_rom_5_std_771.ic12 $F7A4
+gw7-native:044,gwave8:124,GWAVE7 (Inferno),00,SVTAB index 0,Inferno/ic8.inf $FBB2
+gw7-native:098,gwave8:124,GWAVE7 (late),00,SVTAB index 0,Mystic Marathon/mm01_1.a08 $F3F8; Turkey Shoot/rom1.ic8 $E364
+gw7-native:137,gwave8:124,GWAVE7 (ROM4),00,SVTAB index 0,Splat/video_sound_rom_13_std.ic12 $F9F8
+gw7-native:045,gwave8:125,GWAVE7 (Inferno),00,SVTAB index 1,Inferno/ic8.inf $FBB9
+gw7-native:156,gwave8:125,GWAVE7 (late),00,SVTAB index 19,Turkey Shoot/rom1.ic8 $E3E2
+gw7-native:046,gwave8:126,GWAVE7 (Inferno),00,SVTAB index 2,Inferno/ic8.inf $FBC0
+gw7-native:088,gwave8:126,GWAVE7 (late),00,SVTAB index 12,Mystic Marathon/mm01_1.a08 $E450; Turkey Shoot/rom1.ic8 $F382
+gw7-native:047,gwave8:127,GWAVE7 (Inferno),00,SVTAB index 3,Inferno/ic8.inf $FBC7
+gw7-native:090,gwave8:127,GWAVE7 (late),00,SVTAB index 14,Mystic Marathon/mm01_1.a08 $E45E; Turkey Shoot/rom1.ic8 $F390
+gw7-native:048,gwave8:128,GWAVE7 (Inferno),00,SVTAB index 4,Inferno/ic8.inf $FBCE
+gw7-native:167,gwave8:128,GWAVE7 (late),00,SVTAB index 20,Turkey Shoot/rom1.ic8 $F3BA
+gw7-native:051,gwave8:129,GWAVE7 (Inferno),00,SVTAB index 7,Inferno/ic8.inf $FBE3; Inferno/ic8.inf $FBFF
+gw7-native:052,gwave8:130,GWAVE7 (Inferno),00,SVTAB index 8,Inferno/ic8.inf $FBEA
+gw7-native:053,gwave8:131,GWAVE7 (Inferno),00,SVTAB index 9,Inferno/ic8.inf $FBF1
+gw7-native:054,gwave8:132,GWAVE7 (Inferno),00,SVTAB index 10,Inferno/ic8.inf $FBF8
+gw7-native:076,gwave8:133,GWAVE7 (late),00,SVTAB index 0,Mystic Marathon/mm01_1.a08 $E3FC
+gw7-native:079,gwave8:134,GWAVE7 (late),00,SVTAB index 3,Mystic Marathon/mm01_1.a08 $E411
+gw7-native:080,gwave8:135,GWAVE7 (late),00,SVTAB index 4,Mystic Marathon/mm01_1.a08 $E418
+gw7-native:081,gwave8:136,GWAVE7 (late),00,SVTAB index 5,Mystic Marathon/mm01_1.a08 $E41F
+gw7-native:082,gwave8:137,GWAVE7 (late),00,SVTAB index 6,Mystic Marathon/mm01_1.a08 $E426; Turkey Shoot/rom1.ic8 $F358
+gw7-native:083,gwave8:138,GWAVE7 (late),00,SVTAB index 7,Mystic Marathon/mm01_1.a08 $E42D
+gw7-native:084,gwave8:139,GWAVE7 (late),00,SVTAB index 8,Mystic Marathon/mm01_1.a08 $E434; Turkey Shoot/rom1.ic8 $F366
+gw7-native:086,gwave8:140,GWAVE7 (late),00,SVTAB index 10,Mystic Marathon/mm01_1.a08 $E442
+gw7-native:087,gwave8:141,GWAVE7 (late),00,SVTAB index 11,Mystic Marathon/mm01_1.a08 $E449
+gw7-native:089,gwave8:142,GWAVE7 (late),00,SVTAB index 13,Mystic Marathon/mm01_1.a08 $E457; Turkey Shoot/rom1.ic8 $F389
+gw7-native:091,gwave8:143,GWAVE7 (late),00,SVTAB index 15,Mystic Marathon/mm01_1.a08 $E465; Turkey Shoot/rom1.ic8 $F397
+gw7-native:092,gwave8:144,GWAVE7 (late),00,SVTAB index 16,Mystic Marathon/mm01_1.a08 $E46C; Turkey Shoot/rom1.ic8 $F39E
+gw7-native:093,gwave8:145,GWAVE7 (late),00,SVTAB index 17,Mystic Marathon/mm01_1.a08 $E473; Turkey Shoot/rom1.ic8 $F3A5
+gw7-native:094,gwave8:146,GWAVE7 (late),00,SVTAB index 18,Mystic Marathon/mm01_1.a08 $E47A; Turkey Shoot/rom1.ic8 $F3AC
+gw7-native:095,gwave8:147,GWAVE7 (late),00,SVTAB index 19,Mystic Marathon/mm01_1.a08 $E481; Turkey Shoot/rom1.ic8 $F3B3
+gw7-native:096,gwave8:148,GWAVE7 (late),00,SVTAB index 20,Mystic Marathon/mm01_1.a08 $E488
+gw7-native:097,gwave8:149,GWAVE7 (late),00,SVTAB index 21,Mystic Marathon/mm01_1.a08 $E48F; Turkey Shoot/rom1.ic8 $F3C1
+gw7-native:099,gwave8:150,GWAVE7 (late),00,SVTAB index 1,Mystic Marathon/mm01_1.a08 $F3FF; Turkey Shoot/rom1.ic8 $E36B
+gw7-native:138,gwave8:150,GWAVE7 (ROM4),00,SVTAB index 1,Splat/video_sound_rom_13_std.ic12 $F9FF
+gw7-native:100,gwave8:151,GWAVE7 (late),00,SVTAB index 2,Mystic Marathon/mm01_1.a08 $F406; Turkey Shoot/rom1.ic8 $E372
+gw7-native:139,gwave8:151,GWAVE7 (ROM4),00,SVTAB index 2,Splat/video_sound_rom_13_std.ic12 $FA06
+gw7-native:102,gwave8:152,GWAVE7 (late),00,SVTAB index 4,Mystic Marathon/mm01_1.a08 $F414; Turkey Shoot/rom1.ic8 $E380
+gw7-native:141,gwave8:152,GWAVE7 (ROM4),00,SVTAB index 4,Splat/video_sound_rom_13_std.ic12 $FA14
+gw7-native:103,gwave8:153,GWAVE7 (late),00,SVTAB index 5,Mystic Marathon/mm01_1.a08 $F41B
+gw7-native:142,gwave8:153,GWAVE7 (ROM4),00,SVTAB index 5,Splat/video_sound_rom_13_std.ic12 $FA1B
+gw7-native:104,gwave8:154,GWAVE7 (late),00,SVTAB index 6,Mystic Marathon/mm01_1.a08 $F422
+gw7-native:105,gwave8:155,GWAVE7 (late),00,SVTAB index 7,Mystic Marathon/mm01_1.a08 $F429; Turkey Shoot/rom1.ic8 $E395
+gw7-native:106,gwave8:156,GWAVE7 (late),00,SVTAB index 8,Mystic Marathon/mm01_1.a08 $F430
+gw7-native:145,gwave8:156,GWAVE7 (ROM4),00,SVTAB index 8,Splat/video_sound_rom_13_std.ic12 $FA30
+gw7-native:107,gwave8:157,GWAVE7 (late),00,SVTAB index 9,Mystic Marathon/mm01_1.a08 $F437; Turkey Shoot/rom1.ic8 $E3A3
+gw7-native:146,gwave8:157,GWAVE7 (ROM4),00,SVTAB index 9,Splat/video_sound_rom_13_std.ic12 $FA37; Splat/video_sound_rom_13_std.ic12 $FA4C
+gw7-native:108,gwave8:158,GWAVE7 (late),00,SVTAB index 10,Mystic Marathon/mm01_1.a08 $F43E; Turkey Shoot/rom1.ic8 $E3AA
+gw7-native:109,gwave8:159,GWAVE7 (late),00,SVTAB index 11,Mystic Marathon/mm01_1.a08 $F445; Turkey Shoot/rom1.ic8 $E3B1
+gw7-native:110,gwave8:160,GWAVE7 (late),00,SVTAB index 12,Mystic Marathon/mm01_1.a08 $F44C; Turkey Shoot/rom1.ic8 $E3B8
+gw7-native:111,gwave8:161,GWAVE7 (late),00,SVTAB index 13,Mystic Marathon/mm01_1.a08 $F453; Turkey Shoot/rom1.ic8 $E3BF
+gw7-native:112,gwave8:162,GWAVE7 (late),00,SVTAB index 14,Mystic Marathon/mm01_1.a08 $F45A; Turkey Shoot/rom1.ic8 $E3C6
+gw7-native:113,gwave8:163,GWAVE7 (late),00,SVTAB index 15,Mystic Marathon/mm01_1.a08 $F461
+gw7-native:114,gwave8:164,GWAVE7 (late),00,SVTAB index 16,Mystic Marathon/mm01_1.a08 $F468
+gw7-native:116,gwave8:165,GWAVE7 (late),00,SVTAB index 18,Mystic Marathon/mm01_1.a08 $F476
+gw7-native:119,gwave8:166,GWAVE7 (late),00,SVTAB index 21,Mystic Marathon/mm01_1.a08 $F48B; Turkey Shoot/rom1.ic8 $E3F7
+gw7-native:120,gwave8:167,GWAVE7 (late),00,SVTAB index 22,Mystic Marathon/mm01_1.a08 $F492
+gw7-native:121,gwave8:168,GWAVE7 (late),00,SVTAB index 23,Mystic Marathon/mm01_1.a08 $F499; Turkey Shoot/rom1.ic8 $E405
+gw7-native:122,gwave8:169,GWAVE7 (Sinistar),00,SVTAB index 0,sinistar-front-full.bin $F9BB; Sinistar/video_sound_rom_10_std.ic12 $F9B9
+gw7-native:123,gwave8:170,GWAVE7 (Sinistar),00,SVTAB index 1,sinistar-front-full.bin $F9C2; Sinistar/video_sound_rom_10_std.ic12 $F9C0
+gw7-native:124,gwave8:171,GWAVE7 (Sinistar),00,SVTAB index 2,sinistar-front-full.bin $F9C9; Sinistar/video_sound_rom_10_std.ic12 $F9C7
+gw7-native:126,gwave8:172,GWAVE7 (Sinistar),00,SVTAB index 4,sinistar-front-full.bin $F9D7; Sinistar/video_sound_rom_10_std.ic12 $F9D5
+gw7-native:127,gwave8:173,GWAVE7 (Sinistar),00,SVTAB index 5,sinistar-front-full.bin $F9DE; Sinistar/video_sound_rom_10_std.ic12 $F9DC
+gw7-native:128,gwave8:174,GWAVE7 (Sinistar),00,SVTAB index 6,sinistar-front-full.bin $F9E5; Sinistar/video_sound_rom_10_std.ic12 $F9E3
+gw7-native:129,gwave8:175,GWAVE7 (Sinistar),00,SVTAB index 7,sinistar-front-full.bin $F9EC; Sinistar/video_sound_rom_10_std.ic12 $F9EA
+gw7-native:131,gwave8:176,GWAVE7 (Sinistar),00,SVTAB index 9,sinistar-front-full.bin $F9FA; Sinistar/video_sound_rom_10_std.ic12 $F9F8
+gw7-native:132,gwave8:177,GWAVE7 (Sinistar),00,SVTAB index 10,sinistar-front-full.bin $FA01; Sinistar/video_sound_rom_10_std.ic12 $F9FF
+gw7-native:133,gwave8:178,GWAVE7 (Sinistar),00,SVTAB index 11,sinistar-front-full.bin $FA08; Sinistar/video_sound_rom_10_std.ic12 $FA06
+gw7-native:148,gwave8:178,GWAVE7 (ROM4),00,SVTAB index 14,Splat/video_sound_rom_13_std.ic12 $FA5A
+gw7-native:135,gwave8:179,GWAVE7 (Sinistar),00,SVTAB index 13,sinistar-front-full.bin $FA16; Sinistar/video_sound_rom_10_std.ic12 $FA14
+gw7-native:136,gwave8:180,GWAVE7 (Sinistar),00,SVTAB index 14,sinistar-front-full.bin $FA1D; Sinistar/video_sound_rom_10_std.ic12 $FA1B
+gw7-native:143,gwave8:181,GWAVE7 (ROM4),00,SVTAB index 6,Splat/video_sound_rom_13_std.ic12 $FA22
+gw7-native:144,gwave8:182,GWAVE7 (ROM4),00,SVTAB index 7,Splat/video_sound_rom_13_std.ic12 $FA29
+gw7-native:147,gwave8:183,GWAVE7 (ROM4),00,SVTAB index 13,Splat/video_sound_rom_13_std.ic12 $FA53
+gw7-native:149,gwave8:184,GWAVE7 (late),00,SVTAB index 0,Turkey Shoot/rom1.ic8 $E35D
+gw7-native:150,gwave8:185,GWAVE7 (late),00,SVTAB index 4,Turkey Shoot/rom1.ic8 $E379
+gw7-native:151,gwave8:186,GWAVE7 (late),00,SVTAB index 6,Turkey Shoot/rom1.ic8 $E387
+gw7-native:152,gwave8:187,GWAVE7 (late),00,SVTAB index 7,Turkey Shoot/rom1.ic8 $E38E
+gw7-native:153,gwave8:188,GWAVE7 (late),00,SVTAB index 9,Turkey Shoot/rom1.ic8 $E39C
+gw7-native:154,gwave8:189,GWAVE7 (late),00,SVTAB index 16,Turkey Shoot/rom1.ic8 $E3CD
+gw7-native:155,gwave8:190,GWAVE7 (late),00,SVTAB index 17,Turkey Shoot/rom1.ic8 $E3D4
+gw7-native:157,gwave8:191,GWAVE7 (late),00,SVTAB index 20,Turkey Shoot/rom1.ic8 $E3E9
+gw7-native:158,gwave8:192,GWAVE7 (late),00,SVTAB index 21,Turkey Shoot/rom1.ic8 $E3F0
+gw7-native:159,gwave8:193,GWAVE7 (late),00,SVTAB index 23,Turkey Shoot/rom1.ic8 $E3FE
+gw7-native:162,gwave8:194,GWAVE7 (late),00,SVTAB index 4,Turkey Shoot/rom1.ic8 $F34A
+gw7-native:163,gwave8:195,GWAVE7 (late),00,SVTAB index 5,Turkey Shoot/rom1.ic8 $F351
+gw7-native:165,gwave8:196,GWAVE7 (late),00,SVTAB index 10,Turkey Shoot/rom1.ic8 $F374
+gw7-native:166,gwave8:197,GWAVE7 (late),00,SVTAB index 11,Turkey Shoot/rom1.ic8 $F37B
+gw7-native:168,gwave8:198,GWAVE7 (late),00,SVTAB index 22,Turkey Shoot/rom1.ic8 $F3C8
+gw7-native:169,gwave8:199,GWAVE7 (late),00,SVTAB index 23,Turkey Shoot/rom1.ic8 $F3CF
