@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SoundLib · GWAVE8 Sound Editor</title>
+<link rel="icon" type="image/x-icon" href="./favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="favicon.ico" alt="" width="39" height="39"><div><h1>SoundLib<span> / GWAVE8</span></h1><p>Williams sound synthesis editor</p></div></div>
+  <nav><a href="../index.html">Sound catalog</a><a href="README.txt">Documentation</a><span class="version">v0.1</span></nav>
+</header>
+<div class="workspace">
+  <aside class="sidebar">
+    <div class="sidehead"><h2>Sound presets</h2><span id="presetCount" class="count">200</span></div>
+    <label for="search" class="sr-only">Search presets</label><input id="search" type="search" placeholder="Search ID, label or game…" autocomplete="off">
+    <label for="group" class="sr-only">Period groups</label><select id="group"><option value="all">All period groups</option></select>
+    <div id="presetList" class="preset-list" role="list" aria-label="Available presets"></div>
+    <div class="sideactions">
+      <button class="button secondary" id="newPreset">New preset</button>
+      <button class="button secondary" id="importPreset">Import JSON</button>
+      <input id="importFile" type="file" accept="application/json,.json" hidden>
+    </div>
+  </aside>
+  <main>
+    <section class="preset-heading">
+      <div class="headline"><span class="eyebrow" id="presetID">GWAVE8</span><h2 id="presetName">Select a preset</h2><p id="presetGames"></p></div>
+      <div class="preset-actions"><button id="reset" class="button secondary">Reset edits</button><button id="savePreset" class="button secondary">Save custom</button><button id="exportJSON" class="button secondary">Export JSON</button></div>
+    </section>
+    <div class="transport panel">
+      <div class="transport-controls">
+        <button id="play" class="button primary"><span aria-hidden="true">▶</span> Render &amp; play</button>
+        <button id="live" class="button live"><span aria-hidden="true">●</span> Play live</button>
+        <button id="stop" class="button secondary" disabled><span aria-hidden="true">■</span> Stop</button>
+        <label class="volume" for="volume">Volume <input id="volume" type="range" min="0" max="100" value="30"><span id="volValue">30%</span></label>
+      </div>
+      <div class="transport-status"><span id="status" role="status" aria-live="polite">Ready. Press Play to audition.</span><span id="dirty" hidden>Unsaved changes</span></div>
+    </div>
+    <section class="panel params">
+      <div class="section-head"><h2>GWAVE8 parameters</h2><div class="toggle"><button type="button" id="hexMode" aria-pressed="true">HEX</button><button type="button" id="decMode" aria-pressed="false">DEC</button></div></div>
+      <div id="paramGrid" class="param-grid"></div>
+      <div class="settings">
+        <label>E-clock <select id="clock"><option value="894886">894,886 Hz (early arcade)</option><option value="895000">895,000 Hz (pinball)</option><option value="1000000">1,000,000 Hz (late arcade)</option><option value="custom">Custom…</option></select></label>
+        <label id="customClockField" hidden>Custom Hz <input id="customClock" type="number" min="100000" max="4000000" step="1" value="895000"></label>
+        <label>WAV rate <select id="rate"><option value="64000">64,000 Hz (reference)</option><option value="48000">48,000 Hz</option><option value="44100">44,100 Hz</option><option value="96000">96,000 Hz</option></select></label>
+        <label>WAV limit <select id="duration"><option value="10">10 seconds</option><option value="30">30 seconds</option><option value="60">60 seconds</option><option value="120">120 seconds</option></select></label>
+      </div>
+      <p class="field-note">GECHO and GCCNT = 00 wrap to 256; GDCNT = 00 can wrap if frequency increment is nonzero. FOFSET is the initial offset byte. Render limit applies only to buffered WAVs.</p>
+    </section>
+    <div class="editors">
+      <section class="panel data-editor">
+        <div class="section-head"><h2>Waveform</h2><span id="waveLength" class="count"></span></div>
+        <canvas id="waveCanvas" class="edit-canvas" aria-label="Editable waveform. Drag to change samples" tabindex="0"></canvas>
+        <div class="quick-shapes"><button class="button small" data-shape="sine">Sine</button><button class="button small" data-shape="square">Square</button><button class="button small" data-shape="triangle">Triangle</button><button class="button small" data-shape="saw">Saw</button></div>
+        <label for="waveBytes">Waveform bytes (hex)</label><textarea id="waveBytes" rows="3" spellcheck="false" autocomplete="off"></textarea>
+        <div class="field-note">Drag sample levels above, or edit the hexadecimal bytes directly. 1–80 samples.</div>
+      </section>
+      <section class="panel data-editor">
+        <div class="section-head"><h2>Period table</h2><span id="periodLength" class="count"></span></div>
+        <canvas id="periodCanvas" class="edit-canvas" aria-label="Editable period-table values. Drag to change bytes" tabindex="0"></canvas>
+        <div class="quick-shapes"><button class="button small" data-period="rise">Rising</button><button class="button small" data-period="fall">Falling</button><button class="button small" data-period="flat">Constant</button><button class="button small" data-period="reverse">Reverse</button></div>
+        <label for="periodBytes">Period bytes (hex)</label><textarea id="periodBytes" rows="3" spellcheck="false" autocomplete="off"></textarea>
+        <div class="field-note">Values change the DAC delay; lower nonzero values give higher pitches. A 00 delay wraps to 256 cycles of the delay loop.</div>
+      </section>
+    </div>
+    <section class="panel output">
+      <div class="section-head"><h2>Rendered output</h2><div class="output-actions"><button id="playReference" class="button small">Play catalog reference</button><button id="downloadWav" class="button secondary">Download WAV</button></div></div>
+      <canvas id="outputCanvas" class="output-canvas" aria-label="Rendered audio waveform"></canvas>
+      <div class="metrics" id="metrics"><span>Render a preset to see the output waveform and timing.</span></div>
+    </section>
+    <section class="panel assembly">
+      <div class="section-head"><h2>6802 assembly export</h2><div class="output-actions"><button id="copyAsm" class="button small">Copy FCB</button><button id="downloadAsm" class="button secondary">Download ASM</button></div></div>
+      <label class="assembly-label" for="asmLabel">Label <input id="asmLabel" value="NEWSND" maxlength="32"></label>
+      <textarea id="assembly" readonly rows="7" aria-label="Generated 6802 assembly"></textarea>
+      <p class="field-note">Stand-alone GWAVE8 slot 0 representation. Adjust the waveform index and period-table offset when placing this vector at other locations in your ROM.</p>
+    </section>
+    <footer>SoundLib v0.1 · Native GWAVE8 synthesis, unsigned 8-bit mono · Historical data from the supplied Williams ROM catalog. Not an official Williams product.</footer>
+  </main>
+</div>
+<script src="gwave8.js"></script><script src="presets.js"></script><script src="app.js"></script>
+</body>
+</html>
