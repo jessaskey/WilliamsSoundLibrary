@@ -198,7 +198,7 @@
     try{
       const p=selected;if(!p?.reference?.path)return;
       stopAudio(false);const id=runId;
-      const a=new Audio("../"+p.reference.path);refAudio=a;a.volume=Number($("volume").value)/100;
+      const a=new Audio("../docs/"+p.reference.path);refAudio=a;a.volume=Number($("volume").value)/100;
       a.addEventListener("ended",()=>{if(refAudio===a&&id===runId){refAudio=null;$("stop").disabled=true;status("Reference playback complete.")}});
       a.addEventListener("error",()=>{if(refAudio===a&&id===runId){refAudio=null;$("stop").disabled=true;status("Reference WAV not found. Put SoundLib inside the existing catalog folder.",true)}});
       await a.play();if(id!==runId){a.pause();return}$("stop").disabled=false;status("Playing the existing catalog WAV (unedited reference).");
