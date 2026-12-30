@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SoundLib · GWAVE8 Sound Editor</title>
+<title>SoundLib · Williams Sound Editor</title>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar">
-  <div class="brand"><img src="favicon.ico" alt="" width="39" height="39"><div><h1>SoundLib<span> / GWAVE8</span></h1><p>Williams sound synthesis editor</p></div></div>
-  <nav><a href="../index.html">Home</a><a href="../docs/index.html">Sound catalog</a><a href="README.txt">Documentation</a><span class="version">v0.1</span></nav>
+  <div class="brand"><img src="favicon.ico" alt="" width="39" height="39"><div><h1>SoundLib<span id="headerFamily"> / GWAVE8</span></h1><p>Williams sound synthesis editor</p></div></div>
+  <nav><a href="../index.html">Home</a><a href="../docs/index.html">Sound catalog</a><a href="../docs/reference/index.html" target="_blank" rel="noopener">Reference ↗</a><a href="README.txt">Editor help</a><span class="version">v0.2</span></nav>
 </header>
 <div class="workspace">
   <aside class="sidebar">
-    <div class="sidehead"><h2>Sound presets</h2><span id="presetCount" class="count">200</span></div>
+    <div class="sidehead"><h2>Sound presets</h2><span id="presetCount" class="count"></span></div>
     <label for="search" class="sr-only">Search presets</label><input id="search" type="search" placeholder="Search ID, label or game…" autocomplete="off">
+    <label for="familyFilter" class="sr-only">Sound type</label><select id="familyFilter"><option value="all">All sound types</option></select>
     <label for="group" class="sr-only">Period groups</label><select id="group"><option value="all">All period groups</option></select>
     <div id="presetList" class="preset-list" role="list" aria-label="Available presets"></div>
     <div class="sideactions">
@@ -39,17 +40,17 @@
       <div class="transport-status"><span id="status" role="status" aria-live="polite">Ready. Press Play to audition.</span><span id="dirty" hidden>Unsaved changes</span></div>
     </div>
     <section class="panel params">
-      <div class="section-head"><h2>GWAVE8 parameters</h2><div class="toggle"><button type="button" id="hexMode" aria-pressed="true">HEX</button><button type="button" id="decMode" aria-pressed="false">DEC</button></div></div>
-      <div id="paramGrid" class="param-grid"></div>
+      <div class="section-head"><div class="param-heading"><h2 id="paramTitle">GWAVE8 parameters</h2><a id="typeReference" class="type-reference" href="../docs/reference/gwave8.html" target="_blank" rel="noopener">Sound type reference ↗</a></div><div class="toggle"><button type="button" id="hexMode" aria-pressed="true">HEX</button><button type="button" id="decMode" aria-pressed="false">DEC</button></div></div>
+      <p id="nativeNote" class="native-note" hidden></p><div id="paramGrid" class="param-grid"></div><p id="stepHelp" class="field-note">Use the arrows, keyboard ↑/↓ or mouse wheel on a focused field. Bytes wrap; signed fields display signed values in DEC mode.</p>
       <div class="settings">
         <label>E-clock <select id="clock"><option value="894886">894,886 Hz (early arcade)</option><option value="895000">895,000 Hz (pinball)</option><option value="1000000">1,000,000 Hz (late arcade)</option><option value="custom">Custom…</option></select></label>
         <label id="customClockField" hidden>Custom Hz <input id="customClock" type="number" min="100000" max="4000000" step="1" value="895000"></label>
         <label>WAV rate <select id="rate"><option value="64000">64,000 Hz (reference)</option><option value="48000">48,000 Hz</option><option value="44100">44,100 Hz</option><option value="96000">96,000 Hz</option></select></label>
         <label>WAV limit <select id="duration"><option value="10">10 seconds</option><option value="30">30 seconds</option><option value="60">60 seconds</option><option value="120">120 seconds</option></select></label>
       </div>
-      <p class="field-note">GECHO and GCCNT = 00 wrap to 256; GDCNT = 00 can wrap if frequency increment is nonzero. FOFSET is the initial offset byte. Render limit applies only to buffered WAVs.</p>
+      <p id="gwaveNote" class="field-note">GECHO and GCCNT = 00 wrap to 256; GDCNT = 00 can wrap if frequency increment is nonzero. FOFSET is the initial offset byte. Render limit applies only to buffered WAVs.</p>
     </section>
-    <div class="editors">
+    <div id="waveEditors" class="editors">
       <section class="panel data-editor">
         <div class="section-head"><h2>Waveform</h2><span id="waveLength" class="count"></span></div>
         <canvas id="waveCanvas" class="edit-canvas" aria-label="Editable waveform. Drag to change samples" tabindex="0"></canvas>
@@ -74,11 +75,11 @@
       <div class="section-head"><h2>6802 assembly export</h2><div class="output-actions"><button id="copyAsm" class="button small">Copy FCB</button><button id="downloadAsm" class="button secondary">Download ASM</button></div></div>
       <label class="assembly-label" for="asmLabel">Label <input id="asmLabel" value="NEWSND" maxlength="32"></label>
       <textarea id="assembly" readonly rows="7" aria-label="Generated 6802 assembly"></textarea>
-      <p class="field-note">Stand-alone GWAVE8 slot 0 representation. Adjust the waveform index and period-table offset when placing this vector at other locations in your ROM.</p>
+      <p id="asmNote" class="field-note">Stand-alone GWAVE8 slot 0 representation. Adjust the waveform index and period-table offset when placing this vector at other locations in your ROM.</p>
     </section>
-    <footer>SoundLib v0.1 · Native GWAVE8 synthesis, unsigned 8-bit mono · Historical data from the supplied Williams ROM catalog. Not an official Williams product.</footer>
+    <footer>SoundLib v0.2 · 6802-native and GWAVE8 synthesis, unsigned 8-bit mono · Historical data from the supplied Williams ROM catalog. Not an official Williams product.</footer>
   </main>
 </div>
-<script src="gwave8.js"></script><script src="presets.js"></script><script src="app.js"></script>
+<script src="gwave8.js"></script><script src="cpu6800.js"></script><script src="presets.js"></script><script src="native-code.js"></script><script src="native-presets.js"></script><script src="engine.js"></script><script src="app.js"></script>
 </body>
 </html>

@@ -1,0 +1,5 @@
+WilliamsSoundLibrary — documentation and statistics update for SoundLib v0.2
+
+Extract this archive into the repository root, allowing replacement of index.html, docs/index.html, SoundLib/index.html, SoundLib/app.js and SoundLib/style.css. Add the complete docs/reference directory. Commit and push to main. Keep all existing files, including docs/wav, docs/catalog.json, docs/arcade-evidence.json, docs/routine-comparison.html and SoundLib native scripts. This is a patch, not the complete sound archive. No synthesis algorithms, ROM data, presets or WAVs changed. GitHub Pages should continue to publish the main branch root.
+
+Counts are a static snapshot of the current catalog (schema v5) and SoundLib v0.2. Refresh the snapshot when adding System 9/System 11 or other games.

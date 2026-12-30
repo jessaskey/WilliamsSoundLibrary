@@ -1,94 +1,114 @@
-SOUNDLIB v0.1 — GWAVE8 BROWSER EDITOR
-==================================
+SOUNDLIB v0.2 — MULTI-ALGORITHM 6802 SOUND EDITOR
+================================================
 
 INSTALL / GITHUB PAGES
-Extract the soundlib folder from SoundLib.zip into the existing repository's
-docs/ folder, alongside index.html, catalog.json, and wav/. The result is:
-  docs/index.html                existing listening catalog (unchanged)
-  docs/wav/                      existing native command and preset WAVs
-  docs/soundlib/index.html       new editor
-  docs/soundlib/gwave8.js        reusable synthesis and WAV/FCB export engine
-  docs/soundlib/app.js           browser user interface
-  docs/soundlib/audio-worklet.js streaming audio processor
-  docs/soundlib/presets.js       compact GWAVE8 preset data + reference hashes
-  docs/soundlib/style.css
-  docs/soundlib/favicon.ico
-Commit the folder and let GitHub Pages deploy. Open:
-  https://jessaskey.github.io/WilliamsSoundLibrary/soundlib/
+Extract this update at the root of the existing WilliamsSoundLibrary Git
+repository (not inside docs/). It updates two paths:
+  SoundLib/           Web editor, engines, presets and tests
+  docs/index.html     Catalog with Edit and Open links for the new routines
 
-No build system, packages, compilation, server-side code or external network
-dependency. Opening index.html locally supports buffered Render & Play,
-editing and exports. Live AudioWorklet playback requires the HTTPS Pages site
-(or a local HTTP server, e.g. python -m http.server 8000 in docs/ followed by
-http://localhost:8000/soundlib/). Browser autoplay policies require a click.
+Keep all existing docs/wav/, docs/catalog.json, CSVs, root index.html and
+other files. No regenerated WAV files are included or required. GitHub Pages
+must publish the main branch from /(root). Commit the updated files. The app:
+  https://jessaskey.github.io/WilliamsSoundLibrary/SoundLib/
+Specific preset:
+  https://jessaskey.github.io/WilliamsSoundLibrary/SoundLib/?preset=vari%3A00
+The catalog:
+  https://jessaskey.github.io/WilliamsSoundLibrary/docs/
+Home and favicon paths assume the two sibling folders are named exactly
+SoundLib/ and docs/ (case-sensitive on GitHub Pages).
 
-OPTIONAL EXISTING CATALOG INTEGRATION
-Add a normal link anywhere in the existing docs/index.html or README:
-  <a href="soundlib/">Open SoundLib sound editor</a>
-For a particular canonical preset:
-  <a href="soundlib/?preset=gwave8%3A44">Edit GWAVE8:44 in SoundLib</a>
-The editor accepts original alias IDs as well. When adding per-row links in
-the catalog's JavaScript soundRow(r,game,...), use encodeURIComponent(r.id)
-and only show the link if r.family === 'GWAVE8'. The main catalog is not
-overwritten by this ZIP, so existing favicon/custom repository edits stay intact.
+No build, npm, external network or server-side dependency. The editor can
+open locally via file:// for buffered rendering. Live Web Audio needs HTTPS or
+a local HTTP server. From the repository root run python -m http.server 8000
+and navigate to http://localhost:8000/SoundLib/. Audio starts on user click.
 
-USING THE EDITOR
-- Browse/search 200 historical GWAVE8 presets by ID, name, game or period group.
-- Modify the seven logical fields, in hexadecimal or decimal. GDFINC decimal
-  display is signed, while its stored value is still an unsigned byte.
-- Draw the waveform and period-table values with the mouse or touch. For
-  arbitrary length and precise entry, edit the hex arrays directly. Quick
-  shape buttons produce new simple wave/period arrays.
-- GECHO, GCCNT, GECDEC are 4-bit fields (0–15). PRDECA, GDFINC, GDCNT,
-  FOFSET are full 8-bit fields. GECHO/GCCNT zero wrap to 256. GDCNT zero wraps
-  if increment nonzero. Zero period is a delay-loop count of 256. Waveforms
-  must be 1–80 bytes (conservative original RAM/stack allowance), period
-  tables 1–255 bytes.
-- Render & Play: generate an unsigned 8-bit mono PCM buffer using the
-  selected clock/rate/limit. Rendered waveform/statistics are shown. The
-  browser converts to floating-point for audio playback.
-- Play live: cycle-accounted generator runs continuously from a fresh preset
-  snapshot inside an AudioWorklet, at the actual AudioContext sample rate.
-  It returns on routine completion, or Stop interrupts playback. There is no
-  arbitrary 10-second live limit. Editing while playing changes the editor,
-  not the running generator snapshot; press Play to retrigger. Live state/
-  dynamic game-command modulation can be added in a later release.
-- Download WAV: same PCM generator, with RIFF/WAVE header and unsigned
-  8-bit mono. Adjustable render limit up to 120 seconds. The renderer trims
-  stationary leading/trailing output exactly as the existing catalog does.
-- Play catalog reference: reads ../wav/ relative to the editor, with no
-  duplicate audio library. This is the original unedited canonical preview.
-- Save custom stores the current preset in this browser's localStorage;
-  Export JSON makes a portable copy, Import JSON loads it. No cloud backend.
-- Copy FCB / Download ASM exports a standalone slot-zero example: native
-  packed 8-byte vector, length-prefixed waveform table, period bytes. When
-  incorporating into a sound ROM, supply the correct waveform index and
-  period-table offset for your table layout.
-- New preset uses simple newly authored parameter values as a starting point.
+WHAT'S NEW
+- Type filter and 660 native/canonical presets: 474 editable, 186 audition-only.
+- Side-by-side down/up arrows on each parameter. Focus an input for mouse
+  wheel or keyboard Up/Down. Ordinary byte wraps $00 <-> $FF; packed GWAVE8
+  nibble wraps $00 <-> $0F. HEX displays raw bits; DEC displays signed
+  deltas as -128..127 and unsigned 8-bit values as 0..255. A signed field
+  increments 127 -> -128 and decrements 0 -> -1 ($FF). Known native pointer
+  or end-marker bytes are locked and are not stepped.
+- GWAVE8 is the same cycle-accounted semantic translation as v0.1.
+- The other routines run in the JavaScript 6800/6802 CPU interpreter, with
+  exact native clock, PIA address, program entry / command wrapper, and
+  user-supplied original data. Rendering integrates held DAC values using
+  integer rational clock ticks. Native variants remain distinct.
+- Render & play makes a WAV capped at 10, 30, 60 or 120 sec; Play live
+  runs without that duration limit until the routine finishes or Stop.
+  Both modes use the same synthesis engine. Parameter edits apply when the
+  sound is restarted, not midway through an existing running instance.
+- New preset copies the selected native vector (or a default original
+  GWAVE8). Save custom stores a browser-local user preset; JSON export/import
+  keeps the native template ID, original length and edited bytes. v0.1
+  GWAVE8 JSON and browser-local presets remain compatible.
+- Native assembly export emits original data table bytes (FCB); it is not
+  standalone firmware. Preserve caller assumptions and relocate original
+  pointers when integrating with another ROM. Unknown controls are labeled
+  as raw bytes or state; no guessed semantic names are used.
+- Reference playback loads ../docs/wav/... so the original sample can be
+  compared to the current synthesis. The catalog Edit link opens the
+  selected data preset in a new tab; Open means native audition only.
 
-ACCURACY / TESTS
-The engine is a semantic JavaScript translation of the original supplied
-Varkon GWAVE8 routine including cycle accounting, delay-loop wrap, native
-waveform pre-decay/echo decay, period filtering and 8-bit overflow behavior.
-It does not run the full CPU, need a ROM file or use generic audio oscillators.
-Reference captured loader state is fresh reset / direct GWAVE8 entry; native
-command dispatch, Bubbles, Sinistar, Inferno runtime mutations and analog
-output filter are not part of this canonical engine.
+VERIFIED COVERAGE
+200 GWAVE8 canonical presets.
+274 additional editable presets: VARI (original, legacy, Bubbles, Blaster),
+PLAY, SING, JKNOIS, NOISLG, Filtered noise / FNOISE (decoded vectors), KNOCK,
+WISLD, ORGAN (decoded tunes), RADIO waveform, WHIST waveform, Inferno
+modulation and 8-byte program vectors, Inferno decay, PlayBall RAM oscillator
+and DAC stream vectors. Original command calling context is used where no
+isolated capture is available.
+186 additional native command/program auditions: trace-only or undecoded
+programs such as WALSH, HYPER, CANNON, fixed routines, other native noise,
+oscillator, and sequence programs. The E-clock and playback can be tested,
+but there is no fictitious parameter editor for an undecoded trace.
+13 catalog records not offered: no confirmed DAC capture or CVSD speech
+(includes one mixed speech/DAC preview). No separate background sound board,
+stereo simulation, analog output filtering, or CVSD decoder.
 
-We ran:
-  node test.cjs
-200/200 historical 64 kHz reference WAVs matched their existing SHA-256 hashes
-byte-for-byte (181 finite returns, 19 capped captures; native reference clocks
-retained). Six separate 128-sample streaming-vs-buffer tests matched exactly.
-The portable engine is in gwave8.js and can be used without the HTML UI.
+INFERNO DECAY
+The five-byte loader at $EB78 copies two pointer words into $6B..$6E.
+The fifth byte is loaded into A, then overwritten by the first LDAA in
+$E880. It is not a useful independent decay adjustment. $E880 instead reads
+the first two bytes from the first pointer and the initial 13 bytes from
+the second. The editor exposes these two referenced blocks, including delay,
+count, amplitude, mode/control and state bytes. It retains the original
+descriptor and emits the two separately addressed tables for assembly.
+Additional chained blocks are not edited by this release. Exact meanings
+of some control/state bytes remain under investigation.
 
-The 200 presets are derived exclusively from the supplied existing catalog.
-Source ROMs and full audio recordings are not bundled in this editor ZIP.
-Historical audio/data remain distinct from the new SoundLib program.
-Not affiliated with Williams; use of historical materials is subject to their
-applicable rights and permissions.
+NATIVE CODE / DISTRIBUTION
+native-code.js contains address-preserved sound firmware and data windows
+derived exclusively from the user-supplied original ROM images and assembled
+user-supplied sources, not an external ROM collection. PlayBall uses selected
+pages from its multi-purpose sound ROMs as some nominal speech chips contain
+program code. CVSD decoding is not implemented. Before posting this file
+publicly, review whether you have permission to distribute the firmware/data
+it contains. The editor, CPU interpreter and UI are separate source files.
+The app does not fetch any ROM files or audio from external providers.
 
-NEXT
-VARI and other generators, optional runtime modulation, CVSD speech, and
-physical hardware validation. No stereo/multi-board mixing is needed for the
-intended one-board Spellbinder design.
+VALIDATION
+node SoundLib/test.cjs
+node SoundLib/test.cjs --edits   (also checks all 274 editable native vectors)
+All 660 generated reference WAVs, including RIFF headers and sample bytes,
+match the master catalog's SHA-256 exactly at 64 kHz and the native reference
+clock. 524 finite, 136 capped references. Additional streaming tests compare
+128-sample blocks with their untrimmed offline capture. Every editable native
+vector has at least one tested edit that changes output. Native programs may
+produce unexpected, silent, looping or invalid combinations with some edits;
+a renderer error is displayed rather than fabricating audio. An actual browser
+device/audio session has not been tested in this build.
+
+FILES
+index.html / style.css / app.js — web editor, typed fields, wrapping steppers
+gwave8.js — semantic GWAVE8 generator
+cpu6800.js — original cycle-counted interpreter, PIA, DAC, audio integration
+native-code.js — original program/address windows (see distribution note)
+native-presets.js — native data / invocation and reference metadata
+presets.js — 200 GWAVE8 records and legacy aliases
+engine.js — unified validation, streaming, buffered render, FCB export
+audio-worklet.js — realtime playback (same engines)
+test.cjs — optional standalone Node regression test
+favicon.ico — existing Williams-style icon provided in the project
