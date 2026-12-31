@@ -557,6 +557,65 @@
         "assembled": "FF"
       }
     ],
-    "notes": "102 padding-byte differences in $FF92\u2013$FFF7."
+    "notes": "102 padding-byte differences in $FF92–$FFF7."
+  },
+  {
+    "sharedRomGroups": [
+      {
+        "group": "Firepower / Alien Poker / Jungle Lord / Time Fantasy / Firepower II / Star Light (pinball)",
+        "members": [
+          "Firepower (pinball)",
+          "Alien Poker (pinball)",
+          "Jungle Lord (pinball)",
+          "Time Fantasy (pinball)",
+          "Firepower II (pinball)",
+          "Star Light (pinball)"
+        ],
+        "crc32": "55A10D13",
+        "sha1": "521d4cdfb0ed8178b3594cedceae93b772a951a4",
+        "verifiedCopies": [
+          "Jungle Lord/sound12.716",
+          "Time Fantasy/sound12.716",
+          "Star Light/sound3.716"
+        ],
+        "metadataOnly": [
+          "Firepower",
+          "Alien Poker",
+          "Firepower II"
+        ],
+        "note": "Shared main DAC ROM only, not speech ROM or actual game CPU command use. All 32 Jungle Lord and Time Fantasy command captures match."
+      },
+      {
+        "group": "Algar / Barracora (pinball)",
+        "members": [
+          "Algar (pinball)",
+          "Barracora (pinball)"
+        ],
+        "crc32": "67EA12E7",
+        "sha1": "f81e97183442736d5766a7e5e074bc6539e8ced0",
+        "verifiedCopies": [
+          "Barracora/sound12.716"
+        ],
+        "metadataOnly": [
+          "Algar"
+        ],
+        "note": "Shared DAC ROM; Algar identified by published checksum metadata."
+      }
+    ],
+    "newPinballExpansion": {
+      "roms": {
+        "ratrace": {
+          "source": "Rat Race/b486.bin",
+          "sha1": "c56fc5f105fc2c1166e3b22bb09b72af79e0aec1",
+          "crc32": "C54B9402"
+        },
+        "thunderball": {
+          "source": "Thunderball P3/sound12.532",
+          "sha1": "d9c2840acdcd69aab39fc647dd4819eccc06af33",
+          "crc32": "CC70AF52"
+        }
+      },
+      "note": "Rat Race and Thunderball P3; 20 speech selectors detected, no CVSD synthesis. Flash and other missing ROM groups are not included."
+    }
   }
 ]

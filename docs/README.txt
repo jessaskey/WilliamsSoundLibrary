@@ -1,3 +1,7 @@
+CATALOG UPDATE — Rat Race, Thunderball P3 and shared DAC ROM groups
+Shared main DAC ROMs are grouped by exact checksum; the slash-separated game names are all represented by the same DAC firmware, not necessarily identical speech ROMs or main-CPU game usage. Jungle Lord and Time Fantasy have 32 identical command captures; alternate capture provenance is retained in catalog.json. Flash (ROM 1) and the missing ROM 2 group are not included yet.
+{'sounds': 747, 'playableSounds': 715, 'commands': 1500, 'playableCommands': 1257, 'firmwareCaptures': 1227, 'directCaptures': 256, 'uniqueFiles': 1373, 'cappedCaptures': 253, 'gameCount': 34, 'gwaveRecords': 207, 'mergedGwaveRecords': 143, 'nativeTimingComparisons': 0, 'gameGroupCount': 28}
+
 WILLIAMS SOUND ROM LIBRARY — RELATED GWAVE8 PRESETS (catalog v5)
 The 200 GWAVE8 presets are ordered into 106 exact period-table groups. 36 groups have multiple presets; 70 presets have individual period tables. Shared groups appear first. Inside a group, presets are sorted by the normalized parameter byte tuple, waveform bytes, then canonical preset ID. This groups related frequency progressions, not identical audible sounds. In the default related order, the named hex fields and waveform are amber if they differ from the preceding visible preset in the same group. Click the period group ID to show all related presets; switch Sound order to Original preset ID to restore the previous GWAVE8 ordering.
 All previous preset IDs, aliases, data, game commands, WAV files and evidence are unchanged. sounds.csv follows the group ordering; period-groups.csv summarizes each group.
@@ -60,3 +64,6 @@ CAPTURE METHOD
 - All published WAV headers, sample counts and nonconstant data verified; exact duplicate WAV byte strings share a single file. Hardware-level fidelity and every command's audible correctness remain to be checked.
 
 Files: index.html (standalone offline browser interface), sounds.csv (data records), commands.csv (mapping and WAV path), catalog.json (machine-readable manifest), gwave-aliases.csv (original-to-canonical GWAVE data IDs), wav/ (audio).
+
+Shared ROM groups: CRC32 55A10D13; 67EA12E7. Star Light image verified against the supplied Jungle Lord and Time Fantasy main ROMs. Firepower, Alien Poker, Firepower II and Algar are metadata-verified aliases, not separately captured here.
+15 Rat Race / Mystic Marathon matching completed WAVs and one Thunderball selector pair consolidated on completed waveform, cycles and write counts. Original native source data preserved in exactCaptureAliases.
